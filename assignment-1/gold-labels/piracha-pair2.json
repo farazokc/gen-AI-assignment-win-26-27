@@ -1,0 +1,21 @@
+{
+  "pair_id": "piracha-pair2",
+  "domain": "psychology",
+  "paper_a": {
+    "title": "Taking a One-Week Break from Social Media Improves Well-Being, Depression, and Anxiety: A Randomized Controlled Trial",
+    "authors": "Jeffrey Lambert, George Barnstable, Eleanor Minter, Jemima Cooper, and Desmond McEwan",
+    "year": 2022,
+    "doi_or_url": "https://doi.org/10.1089/cyber.2021.0324"
+  },
+  "paper_b": {
+    "title": "Restricting social networking site use for one week produces varied effects on mood but does not increase explicit or implicit desires to use SNSs: Findings from an ecological momentary assessment study",
+    "authors": "Michael Wadsley and Niklas Ihssen",
+    "year": 2023,
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0293467"
+  },
+  "conflicting_claim": "Taking a one-week break from social media produces a general short-term improvement in psychological well-being.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Results, Primary analysis, Table 2: among 154 randomized participants, the group asked to stop using Facebook, Instagram, Twitter, and TikTok had higher well-being at the one-week follow-up than the usual-use group (adjusted mean difference +4.90 points, 95% CI 2.97 to 6.83). Depression and anxiety scores were also lower by 2.17 and 1.68 points, respectively.",
+  "evidence_b": "Results, Figure 2 and accompanying mood analysis: among 35 participants with sufficient mood surveys, average positive affect was lower after the intervention than at baseline (41.22 vs. 48.32, p = .001), while its baseline-to-intervention decline was nonsignificant (p = .111). Exploratory paired tests suggested lower negative affect and boredom during restriction, although the overall phase tests for those outcomes were nonsignificant.",
+  "explanation": "Lambert and colleagues found better well-being and fewer symptoms using a randomized usual-use control group and standardized scales at one week. Wadsley and Ihssen tracked momentary mood within a student sample across baseline, restriction, and follow-up without a parallel control group. They found a mix of mood changes rather than a clear overall benefit. The two studies address the same broad question with different measures and comparisons, and the second study cannot directly test the first study's effects on depression or anxiety."
+}

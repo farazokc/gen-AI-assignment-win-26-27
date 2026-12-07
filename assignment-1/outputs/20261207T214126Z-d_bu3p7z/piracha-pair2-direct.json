@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A reports that a one‑week cessation of social media use significantly improves well‑being, reduces depression and anxiety, whereas Paper B finds that a similar one‑week reduction has no net positive effect on well‑being and may even reduce positive affect.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Both studies examined a one‑week social media reduction in moderate users, but their outcomes diverge: Lambert et al. observed clear mental‑health benefits, while Wadsley and Ihssen reported no overall improvement and some negative affective changes. This direct opposition of results constitutes a contradictory_results conflict."
+}

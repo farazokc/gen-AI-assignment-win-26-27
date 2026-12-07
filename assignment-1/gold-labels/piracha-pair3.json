@@ -1,0 +1,21 @@
+{
+  "pair_id": "piracha-pair3",
+  "domain": "educational psychology",
+  "paper_a": {
+    "title": "The Pen Is Mightier Than the Keyboard: Advantages of Longhand Over Laptop Note Taking",
+    "authors": "Pam A. Mueller and Daniel M. Oppenheimer",
+    "year": 2014,
+    "doi_or_url": "https://doi.org/10.1177/0956797614524581"
+  },
+  "paper_b": {
+    "title": "Don't Ditch the Laptop Just Yet: A Direct Replication of Mueller and Oppenheimer's (2014) Study 1 Plus Mini Meta-Analyses Across Similar Studies",
+    "authors": "Heather L. Urry et al.",
+    "year": 2021,
+    "doi_or_url": "https://doi.org/10.1177/0956797620965541"
+  },
+  "conflicting_claim": "Taking lecture notes by hand, compared with using a laptop, improves performance on conceptual-application questions on a quiz given shortly afterward without reviewing notes.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Study 1, Results, Figure 1 (p. 1161; corrected results in the 2018 corrigendum included in the repository PDF): longhand participants scored higher on conceptual-application items than laptop participants (standardized means 0.162 vs. -0.178, p = .046). The factual-recall comparison was nonsignificant (p = .841).",
+  "evidence_b": "Results, Figure 1 (upper right) and p. 7: the preregistered direct replication found a small, nonsignificant difference on conceptual-application items in the opposite direction (longhand minus laptop, Hedges's g = -0.13, 95% CI -0.45 to 0.20).",
+  "explanation": "Mueller and Oppenheimer reported a longhand advantage for applying lecture concepts in Study 1. Urry and colleagues reproduced the tendency for laptop users to take more notes and copy more words verbatim, but did not reproduce the conceptual-application advantage. The claim that taking notes by hand improves immediate conceptual performance was therefore unsupported in the direct replication."
+}

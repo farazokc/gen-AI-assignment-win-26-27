@@ -1,0 +1,21 @@
+{
+  "pair_id": "piracha-pair1",
+  "domain": "labor economics",
+  "paper_a": {
+    "title": "Does Working from Home Work? Evidence from a Chinese Experiment",
+    "authors": "Nicholas Bloom, James Liang, John Roberts, and Zhichun Jenny Ying",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1093/qje/qju032"
+  },
+  "paper_b": {
+    "title": "Work from Home and Productivity: Evidence from Personnel and Analytics Data on Information Technology Professionals",
+    "authors": "Michael Gibbs, Friederike Mengel, and Christoph Siemroth",
+    "year": 2023,
+    "doi_or_url": "https://doi.org/10.1086/721803"
+  },
+  "conflicting_claim": "Working from home increases output per unit of working time compared with office work.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section IV.A and Table 2 of the July 2013 draft in the repository: Ctrip order takers assigned to work from home answered about 13% more calls per week, partly because they spent more time on calls. The table's estimate for calls per minute on the phone corresponds to a 3.3% increase.",
+  "evidence_b": "Section III, Table 4 and its accompanying discussion: after the shift to home working at an Indian IT firm, employees worked longer and output stayed roughly stable or fell slightly. The preferred full-sample estimate implies a 19% drop in output per hour worked. A subsample estimate using an alternative measure of working time and a linear time trend implies an 8% drop (Table 9).",
+  "explanation": "Bloom and colleagues found a higher call-handling rate in a randomized trial among Chinese call-center volunteers who worked at home four days a week. Gibbs and colleagues found lower task output per hour in a before-and-during comparison of Indian IT professionals who switched to home working during COVID-19. The studies differ in job tasks, how working time and output were measured, and how the move to home working occurred. Their results point in opposite directions for the two settings, and neither study isolates which difference explains the reversal."
+}

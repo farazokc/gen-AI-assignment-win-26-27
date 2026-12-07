@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Mueller and Oppenheimer (2014) reported that laptop note‑taking leads to poorer conceptual learning compared to longhand, whereas Urry et al. (2021) found no significant difference in quiz performance between the two modalities.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Both studies addressed the same research question—whether laptop versus longhand note‑taking affects immediate learning—and employed comparable experimental designs. However, the 2014 study observed a clear performance deficit for laptop users, while the 2021 replication found no such effect. This direct opposition of findings under similar conditions constitutes a contradictory results conflict."
+}

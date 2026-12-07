@@ -1,0 +1,5 @@
+{
+  "conflict_type": "definition_scope_mismatch",
+  "conflicting_claim": "Paper A reports a 13% performance increase from working from home in a call‑center setting, whereas Paper B reports an 8–19% productivity decline in a technology‑company setting, with different productivity metrics (calls/minute vs. output per hour).",
+  "explanation": "The decisive evidence is that the two studies involve fundamentally different job tasks (call‑center vs. tech professionals) and measure productivity on distinct bases (calls per minute and minutes per shift versus overall output). This mismatch in task type and outcome metric triggers the definition_scope_mismatch rule."
+}

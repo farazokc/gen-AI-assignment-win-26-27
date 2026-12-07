@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A reports significant improvements in well-being, depression, and anxiety after a one‑week social media cessation, whereas Paper B finds no net effect on well‑being and reports reductions in both positive and negative affect.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Both studies examined moderate users over a one‑week reduction in SNS use and measured well‑being outcomes. Paper A reports a clear positive effect (MD = 4.9), while Paper B reports no overall benefit and even a drop in positive affect. The comparable design and outcome measures but opposing findings fit the contradictory_results category."
+}

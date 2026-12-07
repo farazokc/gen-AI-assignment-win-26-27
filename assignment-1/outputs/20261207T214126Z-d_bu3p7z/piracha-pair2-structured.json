@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A reports significant improvements in well‑being, depression, and anxiety after a one‑week social media break, whereas Paper B finds no net positive effect on well‑being and even a reduction in positive affect following the same intervention.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Both studies examined a one‑week reduction in social media use among moderate to heavy users, but their outcomes diverge: Lambert et al. observed clear benefits, while Wadsley and Ihssen reported no overall improvement and a loss of positive affect. The discrepancy likely reflects differences in sample size, measurement tools, or analytic focus, yet the core finding—whether a brief digital detox improves mental health—remains directly opposed."
+}

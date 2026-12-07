@@ -1,0 +1,5 @@
+{
+  "conflict_type": "methodological_disagreement",
+  "conflicting_claim": "Paper A reports that laptop note takers perform worse on conceptual questions than longhand note takers, whereas Paper B finds no performance difference on a quiz between the two groups.",
+  "explanation": "Both studies compare laptop versus longhand note taking in a lecture setting, but Paper A measures conceptual question performance while Paper B measures immediate quiz performance. The differing outcome instruments and measurement timing lead to divergent conclusions, illustrating a methodological disagreement rather than a direct contradiction of the same result."
+}

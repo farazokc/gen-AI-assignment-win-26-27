@@ -1,0 +1,5 @@
+{
+  "conflict_type": "contradictory_results",
+  "conflicting_claim": "Paper A reports that working from home increased employee performance by 13% (and up to 22% with selection effects), whereas Paper B finds that productivity fell 8%–19% during the COVID-19 remote‑work period.",
+  "explanation": "The two studies present opposing empirical findings on the impact of remote work: one shows a clear performance boost, the other reports a decline. Both examine large workforces and use objective performance metrics, yet their results diverge, indicating a contradictory outcome regarding WFH’s effect on productivity."
+}

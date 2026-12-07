@@ -1,0 +1,5 @@
+{
+  "conflict_type": "methodological_disagreement",
+  "conflicting_claim": "Lambert et al. (2022) report significant improvements in well-being, depression, and anxiety after a 1‑week social media break, whereas Wadsley and Ihssen (2023) find no net effect on well‑being and mixed affective changes for a similar intervention.",
+  "explanation": "Both studies examined a 1‑week reduction in social media use, but they differ in how they assess benefit: Lambert et al. used self‑reported well‑being, depression, and anxiety scales, while Wadsley and Ihssen employed a battery of affective and motivational measures that revealed no overall well‑being benefit. This measurement difference, with comparable interventions and time frames, fits the methodological_disagreement rule."
+}

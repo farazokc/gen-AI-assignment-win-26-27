@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A reports that working from home (WFH) increases employee performance by 13% (and up to 22% with selection), whereas Paper B reports that WFH during the COVID‑19 pandemic led to a decline in productivity of 8%–19%.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Both studies address the same core question—how WFH affects employee productivity—but under different contexts. Paper A’s randomized experiment in a Chinese travel agency shows a clear performance gain, while Paper B’s observational analysis of an Indian tech firm during a pandemic‑induced shift to remote work finds a productivity loss. The opposing findings suggest that contextual factors (e.g., voluntary vs. mandatory WFH, industry, pandemic stressors) may moderate the effect of remote work on performance."
+}

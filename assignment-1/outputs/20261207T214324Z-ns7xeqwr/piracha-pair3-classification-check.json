@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The original study reported that longhand note taking improves immediate learning, whereas the replication found no advantage for longhand over laptop note taking.",
+  "conflict_type": "replication_failure",
+  "explanation": "Rule A applies because the second abstract explicitly labels the study as a direct replication of Mueller and Oppenheimer (2014) and reports that the original advantage for longhand note taking was absent. The decisive evidence is the statement that “laptop participants did not perform better than longhand participants on the quiz,” directly contradicting the original finding of a longhand advantage."
+}

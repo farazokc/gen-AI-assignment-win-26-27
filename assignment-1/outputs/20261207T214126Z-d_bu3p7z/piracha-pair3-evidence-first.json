@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A reports that laptop note‑taking leads to poorer conceptual learning compared to longhand, whereas Paper B finds no difference in quiz performance between the two modalities.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper B directly replicated Mueller and Oppenheimer’s Study 1 and observed no performance advantage for longhand notes, contradicting the original finding that laptop note‑takers performed worse on conceptual questions. The replication used the same design, materials, and immediate quiz, so the failure to reproduce the effect indicates a replication failure."
+}
